@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <!-- Saytın əsas parametrləri -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulyator</title>
+    <!-- CSS faylını birləşdiririk -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Əsas kalkulyator konteyneri -->
+    <div class="calculator">
+        <!-- Nəticənin göstərildiyi hissə -->
+        <div class="display">
+            <input type="text" id="result" readonly>
+        </div>
+        
+        <!-- Bütün düymələrin olduğu hissə -->
+        <div class="buttons">
+            <!-- Birinci sıra: Təmizləmə və əməliyyat düymələri -->
+            <button onclick="clearDisplay()">C</button>          <!-- Təmizləmə -->
+            <button onclick="deleteLast()">⌫</button>           <!-- Geriyə silmə -->
+            <button onclick="appendToDisplay('/')">/</button>   <!-- Bölmə -->
+            <button onclick="appendToDisplay('*')">×</button>   <!-- Vurma -->
+            
+            <!-- İkinci sıra: Rəqəmlər və çıxma -->
+            <button onclick="appendToDisplay('7')">7</button>   <!-- 7 rəqəmi -->
+            <button onclick="appendToDisplay('8')">8</button>   <!-- 8 rəqəmi -->
+            <button onclick="appendToDisplay('9')">9</button>   <!-- 9 rəqəmi -->
+            <button onclick="appendToDisplay('-')">-</button>   <!-- Çıxma -->
+            
+            <!-- Üçüncü sıra: Rəqəmlər və toplama -->
+            <button onclick="appendToDisplay('4')">4</button>   <!-- 4 rəqəmi -->
+            <button onclick="appendToDisplay('5')">5</button>   <!-- 5 rəqəmi -->
+            <button onclick="appendToDisplay('6')">6</button>   <!-- 6 rəqəmi -->
+            <button onclick="appendToDisplay('+')">+</button>   <!-- Toplama -->
+            
+            <!-- Dördüncü sıra: Rəqəmlər və bərabərlik -->
+            <button onclick="appendToDisplay('1')">1</button>   <!-- 1 rəqəmi -->
+            <button onclick="appendToDisplay('2')">2</button>   <!-- 2 rəqəmi -->
+            <button onclick="appendToDisplay('3')">3</button>   <!-- 3 rəqəmi -->
+            <button onclick="calculate()" class="equals">=</button> <!-- Hesablama -->
+            
+            <!-- Beşinci sıra: Sıfır və nöqtə -->
+            <button onclick="appendToDisplay('0')" class="zero">0</button>  <!-- 0 rəqəmi -->
+            <button onclick="appendToDisplay('.')">.</button>               <!-- Onluq nöqtə -->
+        </div>
+    </div>
+    
+    <!-- JavaScript faylını birləşdiririk -->
+    <script src="script.js"></script>
+</body>
+</html>

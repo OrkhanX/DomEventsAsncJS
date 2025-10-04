@@ -1,0 +1,83 @@
+/* Bütün səhifənin stil parametrləri */
+body {
+    font-family: Arial, sans-serif;        /* Yazı stilini təyin edirik */
+    display: flex;                         /* Fleksbox istifadə edirik */
+    justify-content: center;               /* Üfüqi mərkəzləşdirmə */
+    align-items: center;                   /* Şaquli mərkəzləşdirmə */
+    height: 100vh;                         /* Ekranın tam hündürlüyü */
+    background-color: #f0f0f0;             /* Arxa fon rəngi */
+    margin: 0;                             /* Kenar boşluqlarını sıfırlayırıq */
+}
+
+/* Kalkulyatorun əsas konteyneri */
+.calculator {
+    background-color: #333;                /* Tünd boz rəng */
+    border-radius: 10px;                   /* Küncləri yumru edirik */
+    padding: 20px;                         /* Daxili boşluq */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Kölgə effekti */
+    width: 300px;                          /* Eni 300 piksel */
+}
+
+/* Ekran hissəsinin stili */
+.display {
+    margin-bottom: 15px;                   /* Aşağıdan boşluq */
+}
+
+/* Nəticə göstəricisinin stili */
+#result {
+    width: 100%;                           /* Tam eni tutur */
+    height: 60px;                          /* Hündürlüyü 60 piksel */
+    font-size: 24px;                       /* Böyük yazı ölçüsü */
+    text-align: right;                     /* Yazını sağa düzləyir */
+    padding: 0 10px;                       /* Daxili boşluq */
+    box-sizing: border-box;                /* Ölçüləri düzgün hesablamaq */
+    border: none;                          /* Çərçivəni silirik */
+    border-radius: 5px;                    /* Yumru künclər */
+    background-color: #000;                /* Qara fon */
+    color: #fff;                           /* Ağ yazı rəngi */
+}
+
+/* Düymələr qrupunun stili */
+.buttons {
+    display: grid;                         /* Grid sistemi istifadə edirik */
+    grid-template-columns: repeat(4, 1fr); /* 4 eyni enli sütun */
+    grid-gap: 10px;                        /* Düymələr arası boşluq */
+}
+
+/* Bütün düymələrin ümumi stili */
+button {
+    height: 60px;                          /* Hündürlüyü 60 piksel */
+    font-size: 18px;                       /* Yazı ölçüsü */
+    border: none;                          /* Çərçivə yoxdur */
+    border-radius: 5px;                    /* Yumru künclər */
+    cursor: pointer;                       /* Əlçək simvolu */
+    background-color: #555;                /* Orta boz rəng */
+    color: white;                          /* Ağ yazı rəngi */
+    transition: background-color 0.2s;     /* Rəng dəyişmə animasiyası */
+}
+
+/* Düymənin üzərinə gəldikdə dəyişəcək rəng */
+button:hover {
+    background-color: #777;                /* Açıq boz rəng */
+}
+
+/* Düymə basıldıqda dəyişəcək rəng */
+button:active {
+    background-color: #999;                /* Daha açıq boz rəng */
+}
+
+/* Sıfır düyməsi xüsusi stili */
+.zero {
+    grid-column: span 2;                   /* 2 sütun yer tutur */
+}
+
+/* Bərabərlik düyməsi xüsusi stili */
+.equals {
+    grid-row: span 2;                      /* 2 sıra yer tutur */
+    background-color: #ff9500;             /* Narıncı rəng */
+}
+
+/* Bərabərlik düyməsinin üzərinə gəldikdə */
+.equals:hover {
+    background-color: #ffb143;             /* Açıq narıncı rəng */
+}
